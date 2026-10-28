@@ -36,7 +36,7 @@ geometry: "margin=1in"
 
 **American Studies Teaching Fellowship** (2026)  
 *University of Miami – Graduate School*  
-Amount: $4,300.00  
+Amount: $8,600.00  
 
 **Max and Peggy Kriloff Student Travel Scholarship** (2025)  
 *University of Miami – Graduate School*  
@@ -48,7 +48,7 @@ Amount: $1,000.00
 
 **American Studies Teaching Fellowship** (2025)  
 *University of Miami – Graduate School*  
-Amount: $4,300.00  
+Amount: $8,600.00  
 
 **Max and Peggy Kriloff Student Travel Scholarship** (2023)  
 *University of Miami – Graduate School*  
@@ -144,23 +144,8 @@ Supervisor: Dr. Susanna Allés-Torrent
 
 **Digital Humanities Graduate Fellowship** (2024)  
 *University of Miami*  
-Amount: $1,800.00  
-Supervisor: Dr. Susanna Allés-Torrent  
-
-**Digital Humanities Graduate Fellowship** (2023)  
-*University of Miami*  
-Amount: $1,000.00  
+Amount: $1,500.00  
 Supervisor: Dr. Allison Schifani  
-
-**Master’s Graduate Research Fellowship** (2021–2022)  
-*Coordination of Superior Level Staff Improvement (CAPES), Brazil*  
-Amount: R$ 27,000.00  
-Supervisor: Dr. Adolfo Pizzinato  
-
-**Undergraduate Teaching Fellowship** (2019–2021)  
-*Federal University of Health Sciences of Porto Alegre (UFCSPA), Brazil*  
-Amount: R$ 8,000.00  
-Supervisor: Dr. Daniela Centenaro Levandowski  
 
 ## Projects
 
