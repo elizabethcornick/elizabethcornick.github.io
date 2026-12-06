@@ -15,7 +15,7 @@ geometry: "margin=1in"
 
 **Ph.D. in English**, Expected 2028, University of Miami, GPA: 3.97
 
-- Thesis: *Slouching Toward Someplace: Novel Nostalgias in 1960s American Fiction *
+- Thesis: *Slouching Toward Someplace: Mobility and Infrastructure in American Fiction of the 1960s*
 - Advisor: [Catherine Judd](https://people.miami.edu/profile/343fa14c07b699c998e3ea9ed54e9699)
 - Committee: [Joel Nickels](https://people.miami.edu/profile/9a77155fd628399297835efa093ad13d), [John Funchion](https://www.johnfunchion.com/)
 - **Graduate Certificate in Digital Humanities**, Expected 2027
@@ -216,5 +216,5 @@ Supervisor: Dr. Allison Schifani
 
 ---
 
-*Last updated: October 2026*
+*Last updated: December 2026*
 
